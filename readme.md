@@ -30,6 +30,7 @@ DWI INC is a next-generation, open-source coding project. We offer applications 
 ## Who We Own
 
 **Wired-Office** is owned by **DWI INC**.
+**Bean4u** is owned by **DWI INC**.
 
 ## Explore our applications
 
